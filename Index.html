@@ -1,0 +1,91 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Invitation</title>
+    <style>
+        body {
+            background-color: #fff5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #4a4a4a;
+        }
+
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            border: 2px solid #ffb7b2;
+        }
+
+        .heart {
+            color: #ff4d6d;
+            font-size: 50px;
+            animation: pulse 1.5s infinite;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #ff4d6d;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .details {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: transform 0.2s, background 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #ff758f;
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>Valentine's Day</h1>
+        <p>They say "Hello World" is the first step in code, but I'd rather start my February with you.</p>
+        
+        <div class="details">
+            📅 February 14th <br>
+            📍 Anywhere you like or my choice <br>
+            ⏰ Afterwork
+        </div>
+
+        <a href="mailto:markbalbuena095@gmail.com?subject=Ok! I love you." class="btn">Accept Invitation</a>
+    </div>
+
+</body>
+</html>
